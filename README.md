@@ -1,5 +1,9 @@
 # ✧･ﾟ: *✧･ﾟ:*  Hello, I'm Sky Moura!  *:･ﾟ✧*:･ﾟ✧
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:E8A0BF,100:F4C2D7&height=150&section=header&text=Sky%20Moura&fontSize=45&fontColor=6B294A&animation=fadeIn&fontAlignY=55" />
+</p>
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=25&duration=3000&pause=1000&color=E88CB8&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+in+Progress;JavaScript+%7C+React+%7C+Node.js;Building+ideas+into+digital+experiences+%E2%99%A1" alt="Typing SVG" />
