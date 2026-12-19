@@ -18,71 +18,128 @@ Brazil 🇧🇷 | Pernambuco
 
 ---
 
-## ♡ About me
+### 🌸 Sobre mim
 
-I'm Sky Moura, a Journalism graduate transitioning into technology and currently developing my skills as a Full Stack Developer.
+Sou formada em **Jornalismo**, estudante de **Análise e Desenvolvimento de Sistemas** e desenvolvedora Full Stack em formação.
 
-My background combines communication, analytical thinking, creativity and technology. I enjoy understanding problems, organizing information and building solutions that connect people and ideas.
+Minha trajetória combina comunicação, tecnologia, análise de informações e gestão de processos. Atualmente, estou aprofundando meus conhecimentos em desenvolvimento de software, construção de APIs, bancos de dados e computação em nuvem.
 
-- 🎓 Bachelor's degree in Journalism.
-- 💻 Studying Systems Analysis and Development.
-- 🚀 Full Stack development training at Programadores do Amanhã.
-- ☁️ AWS and Cloud Computing studies.
-- ✨ Interested in software development, web technologies and digital innovation.
+Participo do programa **Programadores do Amanhã**, com foco no desenvolvimento Full Stack, e também venho ampliando meus conhecimentos em Cloud Computing por meio de estudos em AWS.
 
-**My goal:** to build meaningful digital experiences while continuously learning and growing as a developer.
+Acredito que minha experiência profissional anterior agrega uma perspectiva diferente à tecnologia: consigo conectar pensamento analítico, organização, comunicação e resolução de problemas.
 
----
+### 🛠️ Tecnologias e conhecimentos
 
-## 🎀 Tech stack & tools
+**💻 Desenvolvimento**
 
-<div align="center">
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-E8A0BF?style=for-the-badge&logo=javascript&logoColor=6B294A" />
+  <img src="https://img.shields.io/badge/Node.js-D98BB5?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-F4C2D7?style=for-the-badge&logo=express&logoColor=6B294A" />
+  <img src="https://img.shields.io/badge/React-E8A0BF?style=for-the-badge&logo=react&logoColor=6B294A" />
+</p>
 
-### Front-end
+**🗄️ Banco de dados**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=light" />
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-D98BB5?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-E8A0BF?style=for-the-badge&logo=mysql&logoColor=6B294A" />
+  <img src="https://img.shields.io/badge/Sequelize-F4C2D7?style=for-the-badge&logo=sequelize&logoColor=6B294A" />
+</p>
 
-### Back-end
+**☁️ Cloud Computing**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,sequelize&theme=light" />
+<p>
+  <img src="https://img.shields.io/badge/AWS%20EC2-D98BB5?style=for-the-badge&logo=amazonec2&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS%20S3-E8A0BF?style=for-the-badge&logo=amazons3&logoColor=6B294A" />
+  <img src="https://img.shields.io/badge/AWS%20RDS-F4C2D7?style=for-the-badge&logo=amazonrds&logoColor=6B294A" />
+  <img src="https://img.shields.io/badge/AWS%20IAM-D98BB5?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS%20Lambda-E8A0BF?style=for-the-badge&logo=awslambda&logoColor=6B294A" />
+</p>
 
-### Databases
+**🔧 Ferramentas e práticas**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=light" />
+<p>
+  <img src="https://img.shields.io/badge/Git-D98BB5?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-E8A0BF?style=for-the-badge&logo=github&logoColor=6B294A" />
+  <img src="https://img.shields.io/badge/REST%20APIs-F4C2D7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQL-D98BB5?style=for-the-badge" />
+</p>
 
-### Cloud & DevOps
+### 📚 Formação e desenvolvimento
 
-<img src="https://skillicons.dev/icons?i=aws,git,github,vscode&theme=light" />
+- 🎓 Graduação em Jornalismo.
+- 💻 Análise e Desenvolvimento de Sistemas — em andamento.
+- 🚀 Programadores do Amanhã — formação Full Stack.
+- ☁️ Estudos em AWS e Cloud Computing.
+- 🌎 Desenvolvimento de inglês e habilidades profissionais.
 
-</div>
+### 💼 Experiência profissional
 
-### Other skills
+Minha experiência em diferentes ambientes profissionais contribuiu para desenvolver competências que também aplico na área de tecnologia:
 
-- REST APIs
-- SQL
-- Software development fundamentals
-- Workflow and process organization
-- Technical documentation
-- Communication and teamwork
+- **EY:** experiência com processos de compliance, documentação, análise de informações, relatórios e fluxos operacionais.
+- **Setor público:** atuação administrativa e em projetos relacionados a direitos humanos e políticas públicas.
+- **Comunicação:** formação em Jornalismo, produção de conteúdo, organização de informações e comunicação estratégica.
 
----
+### 🚀 Projeto em destaque
 
-## 🌷 Featured projects
+#### MercadoÁgil 2.0
 
-A little collection of things I've been building and learning along the way.
+Projeto colaborativo de desenvolvimento de API para gestão comercial, com foco em operações, pedidos, produtos, vendedores e relatórios financeiros.
 
-<div align="center">
+**Tecnologias e conceitos trabalhados:**
+- Node.js e Express.
+- PostgreSQL e Sequelize.
+- Modelagem de banco de dados relacional.
+- Relacionamentos e integridade dos dados.
+- Regras de negócio e operações transacionais.
+- Documentação e desenvolvimento colaborativo.
 
-### ♡ MercadoÁgil
+🔗 [Acessar o repositório MercadoÁgil](https://github.com/BrunaStefany/mercadoagil)
 
-<a href="https://github.com/BrunaStefany/mercadoagil">
-  <img src="assets/mercadoagil-preview.gif" width="85%" alt="MercadoÁgil project preview" />
-</a>
+### 📈 Minha trajetória
 
-**A project developed in a learning environment, focused on agile practices and software development.**
+| Etapa | Desenvolvimento |
+|---|---|
+| 🎓 Formação | Jornalismo |
+| 💼 Experiência | Comunicação, processos e análise documental |
+| 💻 Transição | Análise e Desenvolvimento de Sistemas |
+| 🚀 Desenvolvimento | Programadores do Amanhã — Full Stack |
+| 🗄️ Backend | Node.js, Express, SQL e PostgreSQL |
+| ☁️ Cloud | Estudos em AWS |
+| 🎯 Objetivo | Consolidar minha carreira em tecnologia |
 
-[View repository](https://github.com/BrunaStefany/mercadoagil)
+### 📊 GitHub Stats
 
-</div>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SkyMoura&show_icons=true&hide_border=true&title_color=D98BB5&icon_color=E8A0BF&text_color=AD7895&bg_color=FFF5F9&locale=pt-br" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SkyMoura&layout=compact&hide_border=true&title_color=D98BB5&text_color=AD7895&bg_color=FFF5F9&locale=pt-br" />
+</p>
 
-> More projects and animated previews will be added as my portfolio
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SkyMoura&theme=rose&hide_border=true&background=FFF5F9&ring=D98BB5&fire=E8A0BF&currStreakLabel=D98BB5" />
+</p>
+
+### 💌 Vamos nos conectar?
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sky-moura-72ab37252/">
+    <img src="https://img.shields.io/badge/LinkedIn-D98BB5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/SkyMoura">
+    <img src="https://img.shields.io/badge/GitHub-E8A0BF?style=for-the-badge&logo=github&logoColor=6B294A" />
+  </a>
+  <a href="mailto:iskymoura@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-F4C2D7?style=for-the-badge&logo=gmail&logoColor=6B294A" />
+  </a>
+</p>
+
+<p align="center">
+  🌷 Obrigada pela visita! Explore meus projetos e acompanhe minha evolução.
+</p>
+
+<p align="center">
+  <i>Technology, communication and analytical thinking.</i>
+</p>
+:::
